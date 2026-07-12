@@ -1,3 +1,5 @@
+This repository was archived by the owner on May 14, 2025. It is now read-only.
+
 # volt api client for nodejs
 
 Easily integrate with the [Volt by Volusion](https://volusion.com/volt) API. This is the core ecommerce data of a store such as Products, Categories, Orders. See [Volt API Documentation](https://app.swaggerhub.com/apis-docs/volusion/VOLT). 
